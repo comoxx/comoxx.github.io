@@ -36,7 +36,7 @@
         - "Research question: do reasoning audio language models (ALMs) ground their reasoning in the voice?"
         - "Designed a benchmark that grades each acoustic claim of a model's reasoning against clinician ratings: 5 datasets (English, Spanish), 25 perceptual dimensions, 10 open-weight reasoning ALMs evaluated."
         - Post-trained Qwen2.5-Omni (7B) with SFT on chain-of-thought traces, then GRPO with a reward I designed on claim correctness. Claim factuality went from 0.54 to 0.60.
-        - Multi-GPU training and evaluation on Jean Zay and Leonardo. First-author paper (ICASSP 2027 workshop).
+        - Multi-GPU training and evaluation on Jean Zay and Leonardo. First-author paper (ICASSP 2027 workshop, <a href="https://arxiv.org/abs/2611.27810">arXiv</a>).
     - title: Machine Learning Research Intern
       institution: WickerLab, University of Auckland, New Zealand
       year: Mar - Jun 2025
@@ -59,7 +59,7 @@
 - title: Publications
   type: list
   contents:
-    - "First author, <i>SLP-Bench: Evaluating and Improving the Voice Claims of Reasoning Audio Language Models on Clinical Speech</i>. Submitted to an ICASSP 2027 workshop."
+    - "First author, <i>SLP-Bench: Evaluating and Improving Acoustic Claims of Reasoning Audio Language Models on Clinical Speech</i>. Submitted to an ICASSP 2027 workshop. <a href=\"https://arxiv.org/abs/2611.27810\">arXiv:2611.27810</a>."
     - "Co-author (L2S), <i>Delivery Race Game: a Stimulative Approach to Engage Youths in Robotics and Control</i>. IFAC WACE 2024."
     - "Co-author (L2S), <i>DroPong: Revisiting the Pong Game with Aerial and Ground Drones</i>. European Control Conference 2024."
 

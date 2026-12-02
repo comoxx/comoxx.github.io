@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: Peer-reviewed papers, in reverse chronological order.
+description: Papers and preprints, in reverse chronological order.
 nav: true
 nav_order: 2
 ---
