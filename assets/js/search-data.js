@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "publications",
-          description: "Peer-reviewed papers, in reverse chronological order.",
+          description: "Papers and preprints, in reverse chronological order.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
@@ -50,6 +50,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-started-a-research-internship-at-callyope-on-reasoning-in-audio-language-models",
           title: 'Started a research internship at Callyope on reasoning in audio language models.',
+          description: "",
+          section: "News",},{id: "news-our-paper-slp-bench-on-checking-the-acoustic-claims-of-reasoning-audio-language-models-against-clinician-ratings-is-on-arxiv-submitted-to-an-icassp-2027-workshop",
+          title: 'Our paper SLP-Bench, on checking the acoustic claims of reasoning audio language models...',
           description: "",
           section: "News",},{id: "projects-traffic-with-cellular-automata",
           title: 'Traffic with cellular automata',
